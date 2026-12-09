@@ -1,0 +1,11 @@
+{
+    "username": "teststudent",
+    "password": "password",
+    "name": "Test Student",
+    "regNo": "REG123",
+    "course": "B.Tech",
+    "year": 1,
+    "contact": "1234567890",
+    "guardianName": "Parent",
+    "guardianContact": "0987654321"
+}
